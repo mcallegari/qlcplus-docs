@@ -57,6 +57,9 @@ STRINGS = {
     "ca": dict(doc="Documentació", subtitle="Guia completa de la versió {n}", version="Versió {n}",
                toc="Índex", release="Release", date="Publicat", written="Escrita per... tu!",
                chapter="Capítol", babel="catalan"),
+    "ru": dict(doc="Документация", subtitle="Подробное руководство по версии {n}", version="Версия {n}",
+               toc="Содержание", release="Релиз", date="Опубликовано", written="Автор... вы!",
+               chapter="Раздел", babel="russian"),
 }
 PDF_TEMPLATES = Path(__file__).resolve().parent / "pdf"
 LOGO = Path("01.basics/qlcplus.svg")  # inside the pages folder
