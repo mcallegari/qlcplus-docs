@@ -1,7 +1,7 @@
 ---
 title: 'Éditeur EFX'
 date: '12:13 21-08-2023'
-media_order: 'efx-general.png,efx-movement.png'
+media_order: 'efx-general.png,efx-movement.png,rgbview.svg'
 ---
 
 Un **EFX** (effet) déplace les fixtures le long d'un tracé mathématique —
@@ -15,10 +15,20 @@ droit de l'espace de travail [Fixtures and Functions](/fixtures-and-functions).
 Un grand **aperçu** en haut montre le tracé et la position de chaque fixture en
 temps réel au fur et à mesure que les réglages sont modifiés.
 
+Deux boutons en haut à droite de l'éditeur font passer l'aperçu à une autre vue.
+Cliquez à nouveau sur le bouton pour revenir à la vue plate (2D).
+
+| Bouton | Ce qu'il fait |
+|--------|--------------|
+| ![](/basics/3dview.svg?resize=48,48) **Vue 3D** | Affiche le tracé sur une sphère, tel que le pan et le tilt des fixtures le dessinent. |
+| ![](rgbview.svg?resize=48,48) **Vue RGB** | Affiche les couleurs émises le long du tracé par les têtes en mode **RGB**. |
+
 | Action | Résultat |
 |--------|--------|
-| **Clic** sur l'aperçu | Bascule entre la vue plate (2D) et la vue sphérique. |
-| **Glisser** dans la vue sphérique | Fait pivoter la sphère horizontalement, afin de pouvoir observer le tracé sous un autre angle. |
+| **Clic** sur l'aperçu | Active ou désactive la vue 3D. |
+| **Glisser** dans la vue 3D | Fait pivoter la sphère horizontalement, afin de pouvoir observer le tracé sous un autre angle. |
+
+Chaque EFX mémorise sa vue jusqu'à la fermeture de QLC+.
 
 ## Fixtures
 

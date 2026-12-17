@@ -1,7 +1,7 @@
 ---
 title: 'Editor EFX'
 date: '12:13 21-08-2023'
-media_order: 'efx-general.png,efx-movement.png'
+media_order: 'efx-general.png,efx-movement.png,rgbview.svg'
 ---
 
 Un **EFX** (effetto) muove i fixture lungo un percorso matematico — cerchi, otto, linee
@@ -14,10 +14,20 @@ L'Editor EFX si apre nel pannello destro dell'area di lavoro [Fixtures and Funct
 Una grande **anteprima** in alto mostra il percorso e la posizione di ogni fixture in
 tempo reale mentre si modificano le impostazioni.
 
+Due pulsanti in alto a destra nell'editor passano l'anteprima a un'altra vista.
+Fare di nuovo clic sul pulsante per tornare alla vista piatta (2D).
+
+| Pulsante | Cosa fa |
+|--------|--------------|
+| ![](/basics/3dview.svg?resize=48,48) **Vista 3D** | Mostra il percorso su una sfera, così come lo disegnano il pan e il tilt dei fixture. |
+| ![](rgbview.svg?resize=48,48) **Vista RGB** | Mostra i colori emessi lungo il percorso dalle teste in modalità **RGB**. |
+
 | Azione | Risultato |
 |--------|--------|
-| **Clic** sull'anteprima | Alterna tra la vista piatta (2D) e la vista sferica. |
-| **Trascinamento** nella vista sferica | Ruota la sfera orizzontalmente, per poter osservare il percorso da un'altra angolazione. |
+| **Clic** sull'anteprima | Attiva e disattiva la vista 3D. |
+| **Trascinamento** nella vista 3D | Ruota la sfera orizzontalmente, per poter osservare il percorso da un'altra angolazione. |
+
+Ogni EFX ricorda la propria vista fino alla chiusura di QLC+.
 
 ## Fixture
 

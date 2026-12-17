@@ -1,7 +1,7 @@
 ---
 title: 'EFX-Editor'
 date: '12:13 21-08-2023'
-media_order: 'efx-general.png,efx-movement.png'
+media_order: 'efx-general.png,efx-movement.png,rgbview.svg'
 ---
 
 Ein **EFX** (Effekt) bewegt Fixtures automatisch entlang eines mathematischen Pfads — Kreise, Achten, Linien und andere Formen. Es ist die schnellste Methode, um Pan/Tilt-Bewegungseffekte (sowie Dimmer- oder RGB-Effekte) über viele Fixtures gleichzeitig zu erzeugen. Der EFX-Editor öffnet sich im rechten Bereich des Arbeitsbereichs [Fixtures and Functions](/fixtures-and-functions).
@@ -10,10 +10,19 @@ Ein **EFX** (Effekt) bewegt Fixtures automatisch entlang eines mathematischen Pf
 
 Eine große **Vorschau** oben zeigt den Pfad und die Position jedes Fixtures in Echtzeit, während Sie die Einstellungen ändern.
 
+Mit zwei Schaltflächen oben rechts im Editor wechseln Sie die Ansicht der Vorschau. Ein weiterer Klick auf die Schaltfläche kehrt zur flachen (2D-) Ansicht zurück.
+
+| Schaltfläche | Was sie bewirkt |
+|--------|--------------|
+| ![](/basics/3dview.svg?resize=48,48) **3D-Ansicht** | Zeigt den Pfad auf einer Kugel, so wie Pan und Tilt der Fixtures ihn zeichnen. |
+| ![](rgbview.svg?resize=48,48) **RGB-Ansicht** | Zeigt die Farben, die Köpfe im Modus **RGB** entlang des Pfads ausgeben. |
+
 | Aktion | Ergebnis |
 |--------|--------|
-| **Klick** auf die Vorschau | Wechselt zwischen der flachen (2D-) Ansicht und der Kugelansicht. |
-| **Ziehen** in der Kugelansicht | Dreht die Kugel horizontal, damit Sie den Pfad aus einem anderen Winkel betrachten können. |
+| **Klick** auf die Vorschau | Schaltet die 3D-Ansicht ein und aus. |
+| **Ziehen** in der 3D-Ansicht | Dreht die Kugel horizontal, damit Sie den Pfad aus einem anderen Winkel betrachten können. |
+
+Jeder EFX merkt sich seine Ansicht, bis Sie QLC+ schließen.
 
 ## Fixtures
 

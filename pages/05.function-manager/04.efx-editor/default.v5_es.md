@@ -1,7 +1,7 @@
 ---
 title: 'Editor EFX'
 date: '12:13 21-08-2023'
-media_order: 'efx-general.png,efx-movement.png'
+media_order: 'efx-general.png,efx-movement.png,rgbview.svg'
 ---
 
 Un **EFX** (efecto) mueve los fixtures a lo largo de una trayectoria matemática — círculos, ochos, líneas y otras formas — de manera automática. Es la forma más rápida de crear efectos de movimiento pan/tilt (además de efectos de dimmer o RGB) en muchos fixtures a la vez. El Editor EFX se abre en el panel derecho del área de trabajo [Fixtures and Functions](/fixtures-and-functions).
@@ -10,10 +10,19 @@ Un **EFX** (efecto) mueve los fixtures a lo largo de una trayectoria matemática
 
 Una gran **vista previa** en la parte superior muestra la trayectoria y la posición de cada fixture en tiempo real mientras se modifican los ajustes.
 
+Dos botones en la parte superior derecha del editor cambian la vista previa a otra vista. Haga clic de nuevo en el botón para volver a la vista plana (2D).
+
+| Botón | Qué hace |
+|--------|--------------|
+| ![](/basics/3dview.svg?resize=48,48) **Vista 3D** | Muestra la trayectoria sobre una esfera, tal como la dibujan el pan y el tilt de los fixtures. |
+| ![](rgbview.svg?resize=48,48) **Vista RGB** | Muestra los colores que emiten a lo largo de la trayectoria las cabezas en modo **RGB**. |
+
 | Acción | Resultado |
 |--------|--------|
-| **Clic** en la vista previa | Alterna entre la vista plana (2D) y la vista esférica. |
-| **Arrastrar** en la vista esférica | Rota la esfera horizontalmente, para poder observar la trayectoria desde otro ángulo. |
+| **Clic** en la vista previa | Activa y desactiva la vista 3D. |
+| **Arrastrar** en la vista 3D | Rota la esfera horizontalmente, para poder observar la trayectoria desde otro ángulo. |
+
+Cada EFX recuerda su vista hasta que se cierra QLC+.
 
 ## Fixtures
 
