@@ -1,7 +1,7 @@
 ---
 title: 'EFX Editor'
 date: '12:13 21-08-2023'
-media_order: 'efx-general.png,efx-movement.png'
+media_order: 'efx-general.png,efx-movement.png,rgbview.svg'
 ---
 
 An **EFX** (effect) moves fixtures along a mathematical path — circles, eights, lines and other shapes — automatically. It's the quickest way to create pan/tilt movement effects (and dimmer or RGB effects) across many fixtures at once. The EFX Editor opens in the right panel of the [Fixtures and Functions](/fixtures-and-functions) workspace.
@@ -10,10 +10,19 @@ An **EFX** (effect) moves fixtures along a mathematical path — circles, eights
 
 A large **preview** at the top shows the path and the position of each fixture in real time as you change the settings.
 
+Two buttons at the top right of the editor switch the preview to another view. Click a button again to return to the flat (2D) view.
+
+| Button | What it does |
+|--------|--------------|
+| ![](/basics/3dview.svg?resize=48,48) **3D view** | Shows the path on a sphere, as the fixtures' pan and tilt draw it. |
+| ![](rgbview.svg?resize=48,48) **RGB view** | Shows the colours that heads in **RGB** mode output along the path. |
+
 | Action | Result |
 |--------|--------|
-| **Click** the preview | Toggles between the flat (2D) view and the sphere view. |
-| **Drag** in the sphere view | Rotates the sphere horizontally, so you can look at the path from another angle. |
+| **Click** the preview | Toggles the 3D view on and off. |
+| **Drag** in the 3D view | Rotates the sphere horizontally, so you can look at the path from another angle. |
+
+Each EFX remembers its view until you close QLC+.
 
 ## Fixtures
 
